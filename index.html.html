@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực hành Tin học 12 - Mũi Né</title>
+    
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #A2F218; 
+            color: #2c3e50;
+        }
+
+        h1 { font-size: 20px; text-align: center; margin: 0; color: #ffffff; }
+        h2 { text-align: center; color: #A2F218; margin-top: 30px; }
+        p { font-size: 15px; }
+        .bold { font-weight: bold; }
+        .italic { font-style: italic; }
+		
+        .bg-dark {
+            background-color: #0DEFE7;
+            color: white;
+            padding: 35px 22px;
+        }
+
+        .bg-light {
+            background-color: #6AAC27;
+            padding: 22px;
+            border-radius: 8px;
+            border: 1px solid #d1d9e0;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 22px;
+        }
+
+        .card {
+            border: 1px solid #ccc; 
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            background: #fff;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.05); 
+        }
+
+        .card img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-right: 15px;
+        }
+
+        .card h3 { margin: 0; font-size: 16px; color: #08F9D9; }
+        .card p { margin: 5px 0 0; font-size: 13px; color: #050A09; }
+
+        #important-box {
+            background-color: #e8f4fd;
+            border-left: 5px solid #1a5276;
+            padding: 15px;
+            margin-bottom: 25px;
+            font-weight: bold; 
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: #fff;
+        }
+        th { background: #1a5276; color: white; padding: 10px; text-align: left; }
+        td { border: 1px solid #ddd; padding: 10px; font-size: 14px; }
+
+        .form-section {
+            background: #66FFFF;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .form-row { display: flex; gap: 10px; margin-bottom: 10px; }
+		input, textarea { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        
+        button {
+            background: #1a5276; color: white; border: none; padding: 10px 25px;
+            cursor: pointer; border-radius: 4px; font-weight: bold;
+        }
+
+        nav { background: #143d59; padding: 10px; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-size: 13px; }
+
+        footer {
+            background: #143d59; color: white; text-align: center; padding: 25px;
+            margin-top: 40px; font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-dark">
+        <h1>TRƯỜNG THPT TIN HỌC 12</h1>
+        <p class="italic" style="text-align: center; color: #bbdefb; margin-top: 5px;">"Khám phá vẻ đẹp du lịch Mũi Né"</p>
+    </header>
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <nav>
+        <a href="trangchu.html">Trang chủ</a>
+        <a href="gioithieu.html">Giới thiệu</a>
+        <a href="sanpham.html">Sản phẩm</a>
+        <a href="lienhe.html">Liên hệ</a>
+    </nav>
+
+    <div style="max-width: 900px; margin: auto; padding: 20px;">
+        
+        <h2>PHẦN NỘI DUNG CHÍNH</h2>
+
+        <div id="important-box">
+            Giới thiệu nhanh: Mũi Né là thiên đường nghỉ dưỡng với những đồi cát trắng mịn và bãi biển xanh ngắt. Đây là địa điểm thực hành thiết kế website lý tưởng cho học sinh lớp 12.
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <img src="https://i.imgur.com/PLCUIwA.jpeg" alt="Ảnh 1">
+                <div>
+                    <h3>Các Địa Điểm Ngắm Hoàng Hôn Đẹp Ở Mũi Né </h3>
+                    <p>Đây là địa điểm lý tưởng để ngắm hoàng hôn. Bạn có thể thả mình trên bãi cát mịn, lắng nghe tiếng sóng vỗ và ngắm nhìn mặt trời từ từ khuất bóng sau đường chân trời..</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://i.ytimg.com/vi/fhrVqNlkKcc/maxresdefault.jpg" alt="Ảnh 2">
+                <div>
+                    <h3>Đồi cát Bay thân yêu ở Mũi NÉ</h3>
+                    <p>Mũi Né hay còn được biết đến với tên gọi đồi cát hồng đầy thi vị, tọa lạc gần bờ biển Hòn Rơm thơ mộng, cách trung tâm thành phố Phan Thiết khoảng 25km. Nơi đây nằm gần kề những khu nghỉ dưỡng danh tiếng như Pandanus Resort, Mũi Né Bay Resort,... đồi cát bay trở thành điểm đến không thể bỏ lỡ, thu hút đông đảo khách đi tour Phan Thiết đến chiêm ngưỡng trong hành trình nghỉ dưỡng tại thành phố biển xinh đẹp này..</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://ik.imagekit.io/tvlk/blog/2022/12/hon-rom-mui-ne-1-1024x683.jpg" alt="Ảnh 3">
+                <div>
+                    <h3>Hòn Rơm Mũi Né 2026</h3>
+                    <p>Hòn Rơm Mũi Né là một trong những điểm tham quan hấp dẫn nhất ở Phan Thiết nên thường xuyên thu hút một lượng lớn du khách đến trải nghiệm và khám phá. Vậy nơi này có điểm vui chơi nào và món ăn ngon gì mà lại có khả năng làm nhiều du khách siêu lòng đến như vậy? Cùng Traveloka tìm hiểu tất tần tần những thông tin chi tiết về điểm tham quan thú vị này ngay sau đây nhé!
+
+.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://bazantravel.com/cdn/medias/uploads/48/48577-lau-tha-mon-ngon-phan-thiet-700x467.jpg" alt="Ảnh 4">
+                <div>
+                    <h3>Cách ăn lẩu thả Mũi Né</h3>
+                    <p>Có tay thì tự ăn đó là người ta nói còn mình sẽ hướng dẫn bạn ăn lẩu thả đây:Đối với lẩu thả khô, trước tiên bạn cho một ít bún và các loại nguyên liệu vào chén, bóp vụn bánh đa cho lên trên, sau đó chan thật nhiều nước mắm đậu phộng là đã có thể thưởng thức. Nước mắm đậu phộng thơm thơm béo béo chính là “linh hồn” của món ăn. Lúc này, tất cả các nguyên liệu được trộn với nhau rất hấp dẫn, chỉ cần cắn một miếng thôi là bạn đã gật gù bởi mùi vị cực kỳ ấn tượng của món ăn dân dã này rồi đấy. </p>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 40px;">Bố cục hiển thị dạng bảng</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Hạng mục</th>
+					<th>Mô tả chi tiết</th>
+                    <th>Liên kết</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Tham quan</td>
+                    <td>Giới thiệu khái quát về mục 1 trong lưới 2x2.</td>
+                    <td><a href="#" style="color:#1a5276;">Xem chi tiết</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Ẩm thực</td>
+                    <td>Tóm tắt điểm chính, hướng dẫn thao tác nhanh.</td>
+                    <td><a href="#" style="color:#1a5276;">Xem chi tiết</a></td>
+                </tr>
+				<tr>
+                    <td>3</td>
+                    <td>Nghĩ dưỡng</td>
+                    <td>Review các khu Resort ở Mũi Né-Phan Thiết.</td>
+                    <td><a href="#" style="color:#1a5276;">Xem chi tiết</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="form-section">
+            <h3>Góp ý cho trang</h3>
+            <div class="form-row">
+                <input type="text" id="name" placeholder="Họ và tên *">
+                <input type="email" placeholder="Email *">
+            </div>
+            <textarea id="msg" rows="3" placeholder="Nội dung góp ý..."></textarea>
+            <br><br>
+            <button id="submitBtn">Gửi góp ý</button>
+            <p id="alertMsg" style="display:none; color: green; font-weight: bold; margin-top:10px;">
+                ✔ Thông báo: Ý kiến của bạn đã được ghi nhận!
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><b>Về website:</b> Trang mẫu phục vụ học tập Tin học 12 (Thực hành thiết kế trang web)</p>
+        <p>Liên hệ: tin-hoc-12@school.edu.vn | Hotline: 0123.456.789</p>
+        <p>© 2026 Tên website. Bảo lưu mọi quyền.</p>
+    </footer>
+
+    <script>
+        document.getElementById('submitBtn').onclick = function() {
+            var name = document.getElementById('name').value;
+            if(name !== "") {
+                document.getElementById('alertMsg').style.display = 'block';
+                alert("Chào " + name + "! Cảm ơn bạn đã đóng góp ý kiến.");
+            } else {
+                alert("Vui lòng nhập tên!");
+            }
+        };
+    </script>
+
+</body>
+</html>
+        
